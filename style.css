@@ -1,0 +1,83 @@
+.container{
+    max-width: 80%;
+    background-color: rgb(218, 61, 17);
+    padding: 50px;
+    margin: auto;
+}
+.container h1,p{
+    text-align: center;
+
+}
+
+#payment-div {
+    font-style: arial;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -90%);
+    text-align: center;
+    background-color: rgba(12, 121, 79, 0.5);
+    padding: 100px;
+    max-width: 80;
+    border-radius: 15px;
+}
+.note{
+    font-style: oblique;
+    color: green;
+}
+}
+.push{
+
+    color: brown;
+    background-color: burlywood;
+    padding: 3%;
+    border-radius: 10px;
+}
+input{
+    width: 80%;
+    border: 2px solid black;
+
+    
+}
+
+/* Seat Buttons */
+.button-row_1 {
+    position: fixed;
+    bottom: 5%;
+    left: 10%;
+    background-color: rgba(175, 93, 25, 0.5);
+    padding: 5%;
+    max-width: 80%;
+    border-radius: 15px;
+}
+
+
+
+.button-row_1 button {
+    width: 50px;
+    height: 30px;
+    margin: 5px;
+    background-color: #ee581d;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.button-row_1 button:hover {
+    background-color: #57b300;
+}
+
+.proceed button{
+    position: fixed;
+    bottom: 500px;
+    right: 40px;
+    width: 100px;
+    height: 30px;
+    margin: 5px;
+    background-color: #51f505;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
